@@ -1,0 +1,26 @@
+.green {
+  color: green;
+  font-weight: bold;
+}
+
+.red {
+  color: red;
+  font-weight: bold;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #1f1f1f;
+  color: #fff;
+}
+
+th {
+  background-color: #333;
+}
+
+td, th {
+  border: 1px solid #444;
+  padding: 8px;
+  text-align: center;
+}

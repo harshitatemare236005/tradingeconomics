@@ -1,0 +1,53 @@
+/* IndicatorTable.css */
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #121212;
+  color: #ffffff;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: #1e1e1e;
+  border: 1px solid #333;
+}
+
+th, td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #333;
+}
+
+th {
+  background-color: #272727;
+  color: #00e676;
+  font-weight: bold;
+}
+
+tr:hover {
+  background-color: #2c2c2c;
+}
+
+h2 {
+  margin-bottom: 16px;
+  color: #00e676;
+}
+
+/* Responsive tweaks */
+@media screen and (max-width: 768px) {
+  table, thead, tbody, th, td, tr {
+    display: block;
+  }
+
+  tr {
+    margin-bottom: 15px;
+  }
+
+  td {
+    padding-left: 50%;
+    position: rela
+  }
+}
