@@ -8,5 +8,11 @@
 
 ## How to Run
 ```bash
+//Terminal 1
+cd project/te-backend
+node server.js
+
+//Terminal 2
+cd project/te-dashboard
 npm install
 npm start
